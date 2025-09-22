@@ -1,0 +1,13 @@
+google-adk>=0.1.0
+python-dotenv>=1.0.0
+litellm>=1.0.0
+google-cloud-aiplatform>=1.38.0
+google-auth>=2.0.0
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.1.0
+requests>=2.31.0
+pydantic>=2.0.0
+fastapi>=0.100.0
+uvicorn>=0.23.0
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
